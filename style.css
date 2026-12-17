@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root{--ink:#381116;--muted:#746568;--green:#790f20;--lime:#ffd43b;--cream:#fff9ee;--orange:#f0a35b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:'DM Sans',sans-serif}.topbar{height:78px;padding:0 7%;background:#790f20;color:#fff;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}.brand{display:flex;align-items:center;gap:12px}.brand-icon{font-size:30px}.brand strong{display:block;font-size:17px}.brand small{display:block;color:#ffe6a1;font-size:11px;margin-top:3px}.cart-button{border:0;background:var(--green);color:white;padding:12px 18px;border-radius:30px;font-weight:700;cursor:pointer}.cart-button span{background:white;color:var(--green);border-radius:50%;padding:3px 7px;margin-left:7px}
+.hero{background:linear-gradient(115deg,#fff8e9,#fff1d3);min-height:440px;padding:65px 12%;display:flex;align-items:center;justify-content:space-between;overflow:hidden}.eyebrow{font-size:10px;letter-spacing:2px;font-weight:700;color:#82916f;margin:0 0 12px}.hero h1{font:700 clamp(48px,6vw,76px)/1.04 'Playfair Display',serif;margin:0}.hero h1 em{color:#a31528;font-style:normal}.hero-copy{max-width:390px;color:var(--muted);line-height:1.7;margin:20px 0 26px}.primary-link{display:inline-block;background:var(--green);color:white;text-decoration:none;padding:14px 20px;border-radius:5px;font-size:13px;font-weight:700}.primary-link span{margin-left:15px}.hero-art{width:320px;height:320px;position:relative;display:grid;place-items:center}.hero-circle{width:260px;height:260px;border-radius:50%;background:#ffe18a;display:grid;place-items:center;font-size:120px;box-shadow:0 25px 50px #314d2518;transform:rotate(-10deg)}.hero-circle span{position:absolute;font-size:70px;right:4px;bottom:20px}.floating-tag{position:absolute;right:-10px;top:30px;background:white;padding:14px 20px;border-radius:8px;box-shadow:0 8px 25px #0001;font-size:12px;line-height:1.5}
+.menu-section{padding:75px 9%}.section-heading{display:flex;justify-content:space-between;align-items:end}.section-heading h2,.how-section h2,.panel-heading h2,.modal h2{font:700 38px 'Playfair Display',serif;margin:0}.search{width:220px;padding:13px 15px;border:1px solid #e5e8df;border-radius:5px;outline-color:var(--green)}.filters{display:flex;gap:9px;margin:27px 0}.filter{background:#f3f4ef;border:0;border-radius:30px;padding:10px 17px;color:#626a5f;cursor:pointer;font-size:12px}.filter.active{background:var(--green);color:white}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.food-card{border:1px solid #edf0e8;border-radius:10px;overflow:hidden;transition:.2s}.food-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px #203b2010}.food-image{height:185px;background:#f2eee5;display:block;position:relative;overflow:hidden}.food-image img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s}.food-card:hover .food-image img{transform:scale(1.045)}.food-image small{position:absolute;top:13px;left:13px;background:#ffd43b;border-radius:20px;padding:5px 10px;font-size:10px;color:var(--green)}.food-info{padding:17px}.food-info h3{margin:0 0 7px;font-size:18px;color:#68111d}.food-info p{margin:0;color:var(--muted);font-size:12px;min-height:34px;line-height:1.5}.food-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:17px}.price{font-weight:700;color:var(--green)}.add-btn{background:#790f20;border:0;color:white;font-weight:700;padding:9px 14px;border-radius:5px;cursor:pointer}.how-section{background:#fff7e8;padding:65px 12%;text-align:center}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:35px;text-align:left}.steps div{border-top:1px solid #dce2d3;padding-top:17px}.steps span{display:block;color:#9bac87;font-size:12px;margin-bottom:15px}.steps b{font-size:15px}.steps p{font-size:12px;color:var(--muted);line-height:1.6}footer{padding:28px 9%;display:flex;background:#790f20;color:#ffe7c0;gap:20px;align-items:center;color:var(--muted);font-size:12px}footer b{color:#fff}footer small{margin-left:auto}
+.overlay{position:fixed;inset:0;background:#17211766;opacity:0;visibility:hidden;transition:.2s;z-index:5}.overlay.show{opacity:1;visibility:visible}.cart-panel{position:fixed;z-index:6;right:0;top:0;height:100%;width:min(420px,100%);background:white;padding:28px;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column}.cart-panel.open{transform:translateX(0)}.panel-heading{display:flex;justify-content:space-between;align-items:center}.panel-heading h2{font-size:30px}.close{border:0;background:#f0f2eb;border-radius:50%;width:36px;height:36px;font-size:24px;cursor:pointer}.cart-items{flex:1;overflow:auto;margin:25px 0}.empty{color:var(--muted);font-size:13px;text-align:center;margin-top:70px}.cart-row{display:flex;align-items:center;gap:12px;border-bottom:1px solid #eee;padding:13px 0}.cart-emoji{font-size:30px}.cart-row div:nth-child(2){flex:1}.cart-row b{display:block;font-size:13px}.cart-row small{color:var(--muted)}.qty{display:flex;align-items:center;gap:8px}.qty button{border:0;background:#eef2e8;border-radius:50%;width:25px;height:25px;cursor:pointer}.cart-bottom{border-top:1px solid #eee;padding-top:18px}.total{display:flex;justify-content:space-between;margin-bottom:17px;font-size:14px}.total strong{font-size:18px;color:var(--green)}.checkout-btn{width:100%;border:0;background:var(--green);color:white;padding:15px;border-radius:5px;font-weight:700;cursor:pointer}.checkout-btn:disabled{opacity:.4;cursor:not-allowed}
+.modal-wrap{position:fixed;inset:0;z-index:8;background:#17211788;display:none;place-items:center;padding:15px}.modal-wrap.show{display:grid}.modal{width:min(460px,100%);background:white;border-radius:12px;padding:30px;position:relative;max-height:95vh;overflow:auto}.modal h2{font-size:32px;margin-bottom:20px}.modal-close{position:absolute;right:20px;top:20px}form label{display:block;font-size:12px;font-weight:700;margin:13px 0}form input,form select,form textarea{display:block;width:100%;margin-top:7px;border:1px solid #e2e7dd;padding:12px;border-radius:5px;font:inherit;font-size:13px;outline-color:var(--green)}form .total{margin-top:20px}.success-box{background:#eff7e7;padding:22px;border-radius:8px;color:var(--green);line-height:1.6}.success-box strong{font-size:22px}
+@media(max-width:750px){.food-image{height:165px}.hero{padding:50px 8%;min-height:0}.hero-art{width:190px;height:190px}.hero-circle{width:160px;height:160px;font-size:75px}.hero-circle span{font-size:40px}.floating-tag{right:-15px;top:0}.menu-section{padding:55px 6%}.menu-grid{grid-template-columns:repeat(2,1fr)}.steps{gap:18px}.section-heading{align-items:start;gap:15px;flex-direction:column}.search{width:100%}}
+@media(max-width:480px){.hero{display:block}.hero-art{margin:25px auto 0}.menu-grid{grid-template-columns:1fr}.food-image{height:190px}.steps{grid-template-columns:1fr}.filters{overflow:auto}.filter{white-space:nowrap}footer{flex-wrap:wrap}footer small{margin-left:0;width:100%}}
+
+/* JNS Fresh Food brand theme */
+:root{--green:#790f20;--lime:#ffe16a;--cream:#fff7e8;--ink:#321016;--muted:#76666a;--orange:#f3b51b}
+body{background:#fffdf8;color:var(--ink)}
+.topbar{background:#790f20;border-bottom:4px solid #f5c12c;color:#fff;min-height:88px}
+.brand-logo{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 3px 5px #0004)}
+.brand strong{font-size:21px;color:#fff;letter-spacing:.2px}.brand strong em{font-style:normal;color:#ffd33d}.brand small{color:#ffe8b1}
+.cart-button{background:#ffcf32;color:#65101c;box-shadow:0 3px 0 #a86b0b}.cart-button span{color:#790f20}
+.hero{background:linear-gradient(115deg,#790f20 0%,#4d0b17 55%,#241016 100%);color:#fff;position:relative}
+.hero .eyebrow{color:#ffd94f}.hero h1{color:#fff}.hero h1 em{color:#ffd43b}.hero-copy{color:#f7e8df}.primary-link{background:#ffcf32;color:#65101c}.hero-circle{background:#ffe5a4}.floating-tag{color:#65101c}
+.eyebrow{color:#9b6c20}.filter.active{background:#790f20}.filter{color:#68111d}.food-image small{color:#68111d}.price{color:#790f20}.add-btn{background:#790f20}.how-section{background:#fff2d5}.steps div{border-color:#e8c56a}.steps span{color:#a47725}
+footer{background:#790f20;color:#ffe7c0}footer span,footer small{color:#ffe7c0}
+.search{outline-color:#790f20}
+.checkout-btn{background:#790f20}
+
+
+/* Use the JNS Fresh Food burger-and-chef-hat logo in the hero artwork */
+.hero-circle{
+  display:grid;
+  place-items:center;
+  width:300px;
+  height:300px;
+  background:#ffe5a4;
+  border-radius:50%;
+  transform:none;
+  overflow:hidden;
+}
+.hero-circle img{
+  display:block;
+  width:88%;
+  height:88%;
+  object-fit:contain;
+}
+@media(max-width:750px){
+  .hero-circle{width:190px;height:190px}
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JNS Fresh Food | Free Order System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img class="brand-logo" src="images/jns-logo.png" alt="JNS Fresh Food logo"><div><strong>JNS <em>Fresh Food</em></strong><small>Eat Fresh • Live Fresh • Free Order System</small></div></div>
+    <button class="cart-button" id="cartToggle">🛒 Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">WELCOME TO JNS FRESH FOOD</p>
+        <h1>Delicious Food.<br><em>Just a Click Away!</em></h1>
+        <p class="hero-copy">Eat fresh, feel great! Choose your favourite meals, order online, and collect your freshly prepared food.</p>
+        <a class="primary-link" href="#menu">Explore menu <span>↓</span></a>
+      </div>
+      <div class="hero-art"><div class="hero-circle"><img src="images/jns-logo.png" alt="JNS Fresh Food burger and chef hat logo"></div><div class="floating-tag">Made fresh<br><b>every day</b></div></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">WHAT'S COOKING?</p><h2>Our menu</h2></div><input id="searchInput" class="search" type="search" placeholder="Search food..."></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All items</button>
+        <button class="filter" data-category="Meals">Meals</button>
+        <button class="filter" data-category="Short Eats">Short eats</button>
+        <button class="filter" data-category="Drinks">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="how-section">
+      <p class="eyebrow">SIMPLE & QUICK</p><h2>How it works</h2>
+      <div class="steps">
+        <div><span>01</span><b>Choose your food</b><p>Browse the menu and add items to your cart.</p></div>
+        <div><span>02</span><b>Place your order</b><p>Enter your name and contact details.</p></div>
+        <div><span>03</span><b>Collect & enjoy</b><p>Show your order number at the canteen.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><b>JNS Fresh Food</b><span>Eat Fresh • Live Fresh • Feel Good</span><small>Thank you for ordering with us! ♥</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="panel-heading"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your cart</h2></div><button class="close" id="closeCart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty">Your cart is empty. Add something tasty!</p></div>
+    <div class="cart-bottom"><div class="total"><span>Total</span><strong id="cartTotal">Rs. 0</strong></div><button class="checkout-btn" id="checkoutBtn">Continue to checkout →</button></div>
+  </aside>
+
+  <div class="modal-wrap" id="checkoutModal">
+    <div class="modal">
+      <button class="close modal-close" id="closeCheckout">×</button>
+      <p class="eyebrow">ALMOST THERE</p><h2>Place your order</h2>
+      <form id="checkoutForm">
+        <label>Your name<input name="customer" required placeholder="Enter your name"></label>
+        <label>Phone number<input name="phone" required type="tel" placeholder="07X XXX XXXX"></label>
+        <label>Pickup time<select name="pickup"><option>As soon as possible</option><option>In 15 minutes</option><option>In 30 minutes</option><option>In 1 hour</option></select></label>
+        <label>Note (optional)<textarea name="note" rows="2" placeholder="Any special request?"></textarea></label>
+        <div class="total"><span>Pay at counter</span><strong id="checkoutTotal">Rs. 0</strong></div>
+        <button class="checkout-btn" type="submit">Confirm order</button>
+      </form>
+      <div id="successBox" class="success-box" hidden></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
